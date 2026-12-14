@@ -297,6 +297,38 @@ a {
   gap: 16px;
 }
 
+.hero-row {
+  align-items: center;
+  row-gap: 48px;
+}
+
+.stats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats li {
+  margin: 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.stats li:last-child {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.stats strong {
+  display: block;
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.stats span {
+  color: var(--color-text-muted);
+}
+
 /* ---------- Kinh nghiệm ---------- */
 .job + .job {
   margin-top: 40px;
@@ -308,15 +340,120 @@ a {
 }
 
 /* ---------- Dự án ---------- */
-.project-grid {
-  row-gap: 24px;
-}
-
 .card {
-  height: 100%;
   padding: 24px;
   border: 1px solid var(--color-border);
   border-radius: 8px;
+  background: var(--color-bg);
+}
+
+.card + .card {
+  margin-top: 24px;
+}
+
+@media (min-width: 992px) {
+  .card {
+    padding: 32px;
+  }
+}
+
+.card-action {
+  margin-top: 24px;
+}
+
+/* Chỉ hiện nửa phải của ảnh bìa: cửa sổ app và tin Telegram */
+.card-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 9;
+  margin-top: 32px;
+  object-fit: cover;
+  object-position: right;
+}
+
+@media (min-width: 992px) {
+  .card-image {
+    margin-top: 0;
+  }
+}
+
+.card-shots {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+@media (min-width: 992px) {
+  .card-shots {
+    margin-top: 0;
+  }
+}
+
+.screenshot {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+/* ---------- Trang dự án ---------- */
+.container.case {
+  max-width: 984px;
+}
+
+.case-hero {
+  padding: 32px 0 var(--section-space);
+}
+
+.case-hero h1 {
+  font-size: var(--text-2xl);
+}
+
+.case-lede {
+  font-size: var(--text-lg);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-bottom: 16px;
+}
+
+.case-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 32px 0 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.figure {
+  display: block;
+  margin-top: 32px;
+}
+
+.figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.shots {
+  row-gap: 32px;
+  margin-top: 32px;
+}
+
+.shots figure {
+  margin: 0;
+}
+
+.shots figcaption {
+  margin-top: 8px;
+  color: var(--color-text-muted);
 }
 
 /* ---------- Kỹ năng ---------- */

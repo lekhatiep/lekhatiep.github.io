@@ -4,9 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Tiep Le – .NET Developer</title>
+    <title data-i18n="page.title">Tiep Le – .NET Developer</title>
     <meta
       name="description"
+      data-i18n-content="page.description"
       content="Tiep Le – .NET Fullstack Developer in Ho Chi Minh City with 5+ years of experience, specializing in ASP.NET Core, SQL Server and Angular."
     />
     <meta property="og:type" content="website" />
@@ -26,6 +27,8 @@
 
     <script src="assets/js/lang-vi.js" defer></script>
     <script src="assets/js/main.js" defer></script>
+
+    <script data-goatcounter="https://tieple.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </head>
 
   <body>
@@ -46,8 +49,8 @@
         </button>
         <nav id="site-nav" class="site-nav" aria-label="Main menu" data-i18n-label="nav.label">
           <ul>
-            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
             <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
             <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
             <li><a href="#about" data-i18n="nav.about">About</a></li>
             <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
@@ -60,39 +63,163 @@
       <!-- ======= Hero ======= -->
       <section id="hero" class="hero">
         <div class="container">
-          <h1 data-i18n="name">Tiep Le</h1>
-          <p class="hero-role">.NET Fullstack Developer</p>
-          <p class="hero-summary" data-i18n="hero.summary">
-            I build and optimize web systems with ASP.NET Core, SQL Server and Angular. 5+ years of experience, including 4+ years with .NET.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects" data-i18n="hero.projects">View projects</a>
-            <a class="button" href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer">
-              <i class="bi bi-file-earmark-text" aria-hidden="true"></i> <span data-i18n="cv">Request CV</span>
-            </a>
+          <div class="row hero-row">
+            <div class="col-lg-7">
+              <h1 data-i18n="name">Tiep Le</h1>
+              <p class="hero-role">.NET Fullstack Developer</p>
+              <p class="hero-summary" data-i18n="hero.summary">
+                I build and optimize web systems with ASP.NET Core, SQL Server and Angular.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#projects" data-i18n="hero.projects">View projects</a>
+                <a class="button" href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer" data-goatcounter-click="request-cv">
+                  <i class="bi bi-file-earmark-text" aria-hidden="true"></i> <span data-i18n="cv">Request CV</span>
+                </a>
+              </div>
+              <ul class="link-list">
+                <li>
+                  <a href="https://github.com/lekhatiep" data-goatcounter-click="github" target="_blank" rel="noopener">
+                    <i class="bi bi-github" aria-hidden="true"></i> GitHub
+                  </a>
+                </li>
+                <li>
+                  <a href="https://linkedin.com/in/lekhatiep" data-goatcounter-click="linkedin" target="_blank" rel="noopener">
+                    <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:tieplekha@gmail.com" data-goatcounter-click="email">
+                    <i class="bi bi-envelope" aria-hidden="true"></i> Email
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-5">
+              <ul class="stats">
+                <li>
+                  <strong data-i18n="stat.mail">30 min → 3 sec</strong>
+                  <span data-i18n="stat.mail.note">Matching a 60,000-email CSV against existing users</span>
+                </li>
+                <li>
+                  <strong data-i18n="stat.search">15 sec → 3 sec</strong>
+                  <span data-i18n="stat.search.note">Site-wide search on a corporate training portal</span>
+                </li>
+                <li>
+                  <strong data-i18n="stat.years">5+ years</strong>
+                  <span data-i18n="stat.years.note">Of experience, including 4+ years with .NET</span>
+                </li>
+              </ul>
+            </div>
           </div>
-          <ul class="link-list">
-            <li>
-              <a href="https://github.com/lekhatiep" target="_blank" rel="noopener">
-                <i class="bi bi-github" aria-hidden="true"></i> GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://linkedin.com/in/lekhatiep" target="_blank" rel="noopener">
-                <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
-              </a>
-            </li>
-            <li>
-              <a href="mailto:tieplekha@gmail.com">
-                <i class="bi bi-envelope" aria-hidden="true"></i> Email
-              </a>
-            </li>
-          </ul>
+        </div>
+      </section>
+
+      <!-- ======= Projects ======= -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <h2 data-i18n="nav.projects">Projects</h2>
+
+          <article class="card">
+            <div class="row">
+              <div class="col-lg-7">
+                <h3>AutoOperation</h3>
+                <p class="meta" data-i18n="auto.meta">
+                  Personal project, 2026, AI-assisted with Claude Code
+                </p>
+                <p data-i18n="auto.desc">
+                  A Windows app that checks subscriber balances on a web portal and alerts the operator on Telegram once a number can be renewed.
+                </p>
+                <ul>
+                  <li data-i18n="auto.resilience">
+                    Pauses when the session expires or the network drops, then resumes at the same number.
+                  </li>
+                  <li data-i18n="auto.architecture">
+                    N-tier architecture that keeps business rules apart from external services.
+                  </li>
+                  <li data-i18n="auto.tests">195 automated test cases with xUnit and Moq.</li>
+                </ul>
+                <p class="tech">
+                  .NET 8, Blazor Server, Playwright, Google Sheets API, LiteDB,
+                  xUnit
+                </p>
+                <a class="button card-action" href="autooperation.html" data-i18n="auto.case">View demo and case study</a>
+              </div>
+              <div class="col-lg-5">
+                <img
+                  class="card-image"
+                  src="assets/projects/autoOperation/portfolio/cover-en.webp"
+                  data-lang-asset
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  alt="AutoOperation progress screen with lookup results and a Telegram alert"
+                  data-i18n-alt="auto.image"
+                />
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="row">
+              <div class="col-lg-7">
+                <h3 data-i18n="exam.title">Driving License Exam Preparation App</h3>
+                <p class="meta" data-i18n="exam.meta">Personal project, 2026</p>
+                <p data-i18n="exam.desc">
+                  A web app for practicing all 600 questions of the Vietnamese car theory test, with timed mock exams and answer review.
+                </p>
+                <ul>
+                  <li data-i18n="exam.split">Separate Angular frontend and Web API backend; exams are scored on the server.</li>
+                  <li data-i18n="exam.deploy">
+                    Automated API deployment to Azure with GitHub Actions.
+                  </li>
+                </ul>
+                <p class="tech">
+                  ASP.NET Core 8, Dapper, SQL Server, Angular 18, Azure, GitHub
+                  Actions
+                </p>
+                <a class="button card-action" href="drivinglicense.html" data-i18n="auto.case">View demo and case study</a>
+                <ul class="link-list">
+                  <li>
+                    <a href="https://github.com/lekhatiep/Svlaixe" data-goatcounter-click="repo-backend" target="_blank" rel="noopener">
+                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.backend">Backend code</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/lekhatiep/Felaixe" data-goatcounter-click="repo-frontend" target="_blank" rel="noopener">
+                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.frontend">Frontend code</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-5">
+                <div class="card-shots">
+                  <img
+                    class="screenshot"
+                    src="assets/projects/DrivingLicense/portfolio/03-exam-progress.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    alt="Mock exam screen with a countdown, a question grid and a traffic sign question"
+                    data-i18n-alt="dl.exam.alt"
+                  />
+                  <img
+                    class="screenshot"
+                    src="assets/projects/DrivingLicense/portfolio/04-review.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    alt="Exam result of 28 out of 30, with the wrong and correct answers marked"
+                    data-i18n-alt="dl.review.alt"
+                  />
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
       <!-- ======= Experience ======= -->
-      <section id="experience" class="section section-alt">
+      <section id="experience" class="section">
         <div class="container">
           <h2 data-i18n="nav.experience">Experience</h2>
 
@@ -102,29 +229,7 @@
             </div>
             <div class="col-lg-9">
               <h3>.NET Developer, Ndex Technologies</h3>
-              <p class="meta" data-i18n="ndex.meta">
-                A 10+ year-old multi-tenant contest platform for a US client. Team of 4 developers and 1 QC.
-              </p>
-              <ul>
-                <li data-i18n="ndex.mail">
-                  Cut the mail recipient preview time (matching a 60,000-email CSV against existing users) from <strong>30 minutes to 3 seconds</strong> by refactoring C# logic and optimizing SQL queries.
-                </li>
-                <li data-i18n="ndex.search">
-                  Sped up site-wide search on a corporate training portal from <strong>15 seconds to 3 seconds</strong> using SQL Server Full-Text Search with synonym expansion.
-                </li>
-                <li data-i18n="ndex.export">
-                  Reduced the export time of a 60,000-row CSV in a Windows Service from <strong>over 30 minutes to under 15 minutes</strong>.
-                </li>
-                <li data-i18n="ndex.sync">
-                  Built API-based user data synchronization between the main application and a standalone .NET Core service storing AES-encrypted data.
-                </li>
-                <li data-i18n="ndex.migrate">
-                  Migrated the admin mailing feature from .NET Framework to .NET Core.
-                </li>
-                <li data-i18n="ndex.paypal">
-                  Integrated the PayPal SDK into the donation module of a community events website.
-                </li>
-              </ul>
+              <p data-i18n="ndex.summary">Worked on a 10+ year-old multi-tenant contest platform for a US client: sped up mailing, search and export features, synchronized data between services, and migrated an admin feature to .NET Core.</p>
               <p class="tech">ASP.NET MVC, .NET Core, SQL Server, Windows Service</p>
             </div>
           </article>
@@ -135,15 +240,7 @@
             </div>
             <div class="col-lg-9">
               <h3>.NET Developer, VV Solutions</h3>
-              <p class="meta" data-i18n="vv.meta">An ERP system built from scratch.</p>
-              <ul>
-                <li data-i18n="vv.api">
-                  Built REST APIs for the HR module and parts of the Accounting module, designing the database with Entity Framework Code First.
-                </li>
-                <li data-i18n="vv.jobs">
-                  Implemented background jobs with Hangfire; deployed with Docker and CI/CD pipelines on Jenkins and GitLab.
-                </li>
-              </ul>
+              <p data-i18n="vv.summary">Built REST APIs for the HR module and parts of the Accounting module of a new ERP system, with background jobs and CI/CD.</p>
               <p class="tech">.NET Core, PostgreSQL, Hangfire, Docker</p>
             </div>
           </article>
@@ -154,7 +251,7 @@
             </div>
             <div class="col-lg-9">
               <h3>Backend Developer, RikkeiSoft</h3>
-              <p class="meta" data-i18n="rikkei.meta">Developed RESTful APIs with PHP (CakePHP) and MySQL.</p>
+              <p data-i18n="rikkei.meta">Developed RESTful APIs with PHP (CakePHP) and MySQL.</p>
             </div>
           </article>
 
@@ -164,79 +261,9 @@
             </div>
             <div class="col-lg-9">
               <h3>SAP Developer, FPT Software</h3>
-              <p class="meta" data-i18n="fpt.meta">
-                Developed financial reports and database structures using ABAP on SAP HANA, and automated data extraction.
-              </p>
+              <p data-i18n="fpt.summary">Developed financial reports with ABAP on SAP HANA.</p>
             </div>
           </article>
-        </div>
-      </section>
-
-      <!-- ======= Projects ======= -->
-      <section id="projects" class="section">
-        <div class="container">
-          <h2 data-i18n="nav.projects">Projects</h2>
-          <div class="row project-grid">
-            <div class="col-lg-6">
-              <article class="card">
-                <h3 data-i18n="exam.title">Driving License Exam Preparation App</h3>
-                <p class="meta" data-i18n="exam.meta">Personal project, 2026</p>
-                <p data-i18n="exam.desc">
-                  A web app for practicing the driving theory test with randomized exams and question review.
-                </p>
-                <ul>
-                  <li data-i18n="exam.split">Separate Angular frontend and Web API backend.</li>
-                  <li data-i18n="exam.deploy">
-                    Automated deployment to Azure with a GitHub Actions CI/CD pipeline.
-                  </li>
-                </ul>
-                <p class="tech">
-                  ASP.NET Core, Web API, SQL Server, Angular 18, Azure, GitHub
-                  Actions
-                </p>
-                <ul class="link-list">
-                  <li>
-                    <a href="https://github.com/lekhatiep/Svlaixe" target="_blank" rel="noopener">
-                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.backend">Backend code</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://github.com/lekhatiep/Felaixe" target="_blank" rel="noopener">
-                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.frontend">Frontend code</span>
-                    </a>
-                  </li>
-                </ul>
-              </article>
-            </div>
-
-            <div class="col-lg-6">
-              <article class="card">
-                <h3>AutoOperation</h3>
-                <p class="meta" data-i18n="auto.meta">
-                  Personal project, 2026, AI-assisted with Claude Code
-                </p>
-                <p data-i18n="auto.desc">
-                  A tool that automates subscriber balance checks: it reads lists from Google Sheets, looks them up on a web portal and sends Telegram alerts.
-                </p>
-                <ul>
-                  <li data-i18n="auto.requirements">Wrote the business requirements.</li>
-                  <li data-i18n="auto.architecture">
-                    N-tier structure with interface-based dependencies and unit tests using xUnit and Moq.
-                  </li>
-                  <li data-i18n="auto.resilience">
-                    Handles session expiry, network drops and retries, with pause and resume.
-                  </li>
-                  <li data-i18n="auto.package">
-                    Packaged as a self-contained Windows build for a non-technical user.
-                  </li>
-                </ul>
-                <p class="tech">
-                  .NET 8, Blazor Server, Playwright, Google Sheets API, LiteDB,
-                  xUnit
-                </p>
-              </article>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -337,22 +364,22 @@
         <div class="container">
           <h2 data-i18n="nav.contact">Contact</h2>
           <p data-i18n="contact.intro">The fastest way to reach me is by email.</p>
-          <a class="button button-primary" href="mailto:tieplekha@gmail.com">
+          <a class="button button-primary" href="mailto:tieplekha@gmail.com" data-goatcounter-click="email">
             <i class="bi bi-envelope" aria-hidden="true"></i> tieplekha@gmail.com
           </a>
           <ul class="link-list">
             <li>
-              <a href="https://linkedin.com/in/lekhatiep" target="_blank" rel="noopener">
+              <a href="https://linkedin.com/in/lekhatiep" data-goatcounter-click="linkedin" target="_blank" rel="noopener">
                 <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
               </a>
             </li>
             <li>
-              <a href="https://github.com/lekhatiep" target="_blank" rel="noopener">
+              <a href="https://github.com/lekhatiep" data-goatcounter-click="github" target="_blank" rel="noopener">
                 <i class="bi bi-github" aria-hidden="true"></i> GitHub
               </a>
             </li>
             <li>
-              <a href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer">
+              <a href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer" data-goatcounter-click="request-cv">
                 <i class="bi bi-file-earmark-text" aria-hidden="true"></i> <span data-i18n="cv">Request CV</span>
               </a>
             </li>

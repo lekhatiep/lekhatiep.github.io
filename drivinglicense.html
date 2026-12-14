@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title data-i18n="dl.title">Driving License Exam Preparation App – Case study – Tiep Le</title>
+    <meta
+      name="description"
+      data-i18n-content="dl.description"
+      content="Case study: a driving theory practice app with Angular 18, ASP.NET Core 8, Dapper and Azure SQL."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Driving License Exam Preparation App – Case study" />
+    <meta
+      property="og:description"
+      content="Case study: a driving theory practice app with Angular 18, ASP.NET Core 8, Dapper and Azure SQL."
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+
+    <link href="assets/vendor/bootstrap/css/bootstrap-reboot.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap/css/bootstrap-grid.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+
+    <script src="assets/js/lang-vi.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+
+    <script data-goatcounter="https://tieple.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="logo" href="index.html" data-i18n="name">Tiep Le</a>
+        <button class="lang-toggle" type="button" lang="vi">Tiếng Việt</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main menu" data-i18n-label="nav.label">
+          <ul>
+            <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="index.html#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="case-hero">
+        <div class="container case">
+          <a class="back-link" href="index.html#projects"><i class="bi bi-arrow-left" aria-hidden="true"></i> <span data-i18n="case.back">All projects</span></a>
+          <h1 data-i18n="exam.title">Driving License Exam Preparation App</h1>
+          <p class="case-lede" data-i18n="dl.lede">A web app for learning the 600 questions of the Vietnamese car theory test and practicing under exam conditions.</p>
+          <p class="tech">Angular 18, ASP.NET Core 8, Dapper, Azure SQL, Cloudinary, GitHub Actions</p>
+          <ul class="link-list">
+            <li>
+              <a href="https://github.com/lekhatiep/Svlaixe" data-goatcounter-click="repo-backend" target="_blank" rel="noopener">
+                <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.backend">Backend code</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/lekhatiep/Felaixe" data-goatcounter-click="repo-frontend" target="_blank" rel="noopener">
+                <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.frontend">Frontend code</span>
+              </a>
+            </li>
+          </ul>
+
+          <video
+            class="case-video"
+            controls
+            playsinline
+            preload="none"
+            width="1920"
+            height="1080"
+            poster="assets/projects/DrivingLicense/portfolio/demo-poster.webp"
+            src="assets/projects/DrivingLicense/portfolio/demo.mp4"
+            aria-label="Driving license app demo video"
+            data-i18n-label="dl.video"
+          ></video>
+          <p class="meta" data-i18n="dl.note">75-second demo, no sound. The app is in Vietnamese; the captions are in English.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="dl.use">From studying to a mock exam</h2>
+          <p data-i18n="dl.use.1">Learners can go through the questions at their own pace, then check whether they are ready with a timed exam.</p>
+          <div class="row shots">
+            <figure class="col-md-6">
+              <a href="assets/projects/DrivingLicense/portfolio/01-study.webp" target="_blank" rel="noopener">
+                <img
+                  class="screenshot"
+                  src="assets/projects/DrivingLicense/portfolio/01-study.webp"
+                  width="1920"
+                  height="1200"
+                  loading="lazy"
+                  alt="Study screen with a traffic scenario question and the correct answer marked"
+                  data-i18n-alt="dl.study.alt"
+                />
+              </a>
+              <figcaption data-i18n="dl.study.cap">Study by chapter or search, with instant feedback</figcaption>
+            </figure>
+            <figure class="col-md-6">
+              <a href="assets/projects/DrivingLicense/portfolio/02-exam-select.webp" target="_blank" rel="noopener">
+                <img
+                  class="screenshot"
+                  src="assets/projects/DrivingLicense/portfolio/02-exam-select.webp"
+                  width="1920"
+                  height="1200"
+                  loading="lazy"
+                  alt="Licence class selection with exam history below"
+                  data-i18n-alt="dl.select.alt"
+                />
+              </a>
+              <figcaption data-i18n="dl.select.cap">Choose a licence class and see past attempts</figcaption>
+            </figure>
+            <figure class="col-md-6">
+              <a href="assets/projects/DrivingLicense/portfolio/03-exam-progress.webp" target="_blank" rel="noopener">
+                <img
+                  class="screenshot"
+                  src="assets/projects/DrivingLicense/portfolio/03-exam-progress.webp"
+                  width="1920"
+                  height="1200"
+                  loading="lazy"
+                  alt="Mock exam screen with a countdown, a question grid and a traffic sign question"
+                  data-i18n-alt="dl.exam.alt"
+                />
+              </a>
+              <figcaption data-i18n="dl.exam.cap">Take a mock exam: 30 random questions in 30 minutes</figcaption>
+            </figure>
+            <figure class="col-md-6">
+              <a href="assets/projects/DrivingLicense/portfolio/04-review.webp" target="_blank" rel="noopener">
+                <img
+                  class="screenshot"
+                  src="assets/projects/DrivingLicense/portfolio/04-review.webp"
+                  width="1920"
+                  height="1200"
+                  loading="lazy"
+                  alt="Exam result of 28 out of 30, with the wrong and correct answers marked"
+                  data-i18n-alt="dl.review.alt"
+                />
+              </a>
+              <figcaption data-i18n="dl.review.cap">Review every answer after submitting</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container case">
+          <h2 data-i18n="dl.arch">Architecture</h2>
+          <p data-i18n="dl.arch.1">The Angular app and the API are separate projects. The API uses Dapper to query Azure SQL, where a stored procedure picks the random exam questions.</p>
+          <p data-i18n="dl.arch.2">Each push to the main branch builds the API and deploys it to Azure App Service through GitHub Actions.</p>
+          <a class="figure" href="assets/projects/DrivingLicense/portfolio/architecture.svg" target="_blank" rel="noopener">
+            <img
+              src="assets/projects/DrivingLicense/portfolio/architecture.svg"
+              width="1600"
+              height="850"
+              loading="lazy"
+              alt="System diagram: the Angular app calls an ASP.NET Core API on Azure App Service, which queries Azure SQL; GitHub Actions deploys the API"
+              data-i18n-alt="dl.arch.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="dl.flow">Scoring on the server</h2>
+          <p data-i18n="dl.flow.1">During the exam, answers are saved in the browser, so no request is needed for each question. On submit, the API checks every answer against the database and returns the score. Passing takes 27 out of 30.</p>
+          <p data-i18n="dl.flow.2">Exam history also stays in the browser, so learners do not need an account.</p>
+          <a class="figure" href="assets/projects/DrivingLicense/portfolio/exam-flow.svg" target="_blank" rel="noopener">
+            <img
+              src="assets/projects/DrivingLicense/portfolio/exam-flow.svg"
+              width="1600"
+              height="1226"
+              loading="lazy"
+              alt="Sequence diagram of a mock exam: get random questions, save answers in the browser, submit, score on the server and show the review"
+              data-i18n-alt="dl.flow.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container case">
+          <h2 data-i18n="case.next">Want to know more?</h2>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:tieplekha@gmail.com" data-goatcounter-click="email">
+              <i class="bi bi-envelope" aria-hidden="true"></i> <span data-i18n="case.email">Email me</span>
+            </a>
+            <a class="button" href="index.html#projects" data-i18n="case.back">All projects</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

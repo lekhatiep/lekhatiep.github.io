@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title data-i18n="case.title">AutoOperation – Case study – Tiep Le</title>
+    <meta
+      name="description"
+      data-i18n-content="case.description"
+      content="Case study: a .NET 8 app that automates subscriber balance checks with Blazor Server, Playwright and Telegram alerts."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="AutoOperation – Case study" />
+    <meta
+      property="og:description"
+      content="Case study: a .NET 8 app that automates subscriber balance checks with Blazor Server, Playwright and Telegram alerts."
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+
+    <link href="assets/vendor/bootstrap/css/bootstrap-reboot.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap/css/bootstrap-grid.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+
+    <script src="assets/js/lang-vi.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+
+    <script data-goatcounter="https://tieple.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="logo" href="index.html" data-i18n="name">Tiep Le</a>
+        <button class="lang-toggle" type="button" lang="vi">Tiếng Việt</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main menu" data-i18n-label="nav.label">
+          <ul>
+            <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="index.html#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="case-hero">
+        <div class="container case">
+          <a class="back-link" href="index.html#projects"><i class="bi bi-arrow-left" aria-hidden="true"></i> <span data-i18n="case.back">All projects</span></a>
+          <h1>AutoOperation</h1>
+          <p class="case-lede" data-i18n="case.lede">A Windows app that checks subscriber balances automatically and sends a Telegram alert once a number can be renewed.</p>
+          <p class="tech">.NET 8, Blazor Server, Playwright, Google Sheets API, LiteDB, xUnit</p>
+
+          <video
+            class="case-video"
+            controls
+            playsinline
+            preload="none"
+            width="1920"
+            height="1080"
+            poster="assets/projects/autoOperation/portfolio/cover-en.webp"
+            src="assets/projects/autoOperation/portfolio/demo-en.mp4"
+            data-lang-asset
+            aria-label="AutoOperation demo video"
+            data-i18n-label="case.video"
+          ></video>
+          <p class="meta" data-i18n="case.mock">90-second demo, no sound. The app is real; the portal, phone numbers and Telegram messages are mocks.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="case.problem">The problem</h2>
+          <p data-i18n="case.problem.1">An operator has a list of phone numbers and needs to know when each one has enough balance to renew. Balances are only visible on a web portal, one number at a time, and a number that is short now may be topped up later.</p>
+          <p data-i18n="case.problem.2">The app had to repeat those checks on its own, and be simple enough for a non-technical user to run.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container case">
+          <h2 data-i18n="case.solution">The solution</h2>
+          <p data-i18n="case.solution.1">The app runs on the operator’s own computer. It reads the list from Google Sheets, then uses Playwright to control a browser the operator has already signed in to, so it never stores a password.</p>
+          <a class="figure" href="assets/projects/autoOperation/portfolio/system-en.webp" data-lang-asset target="_blank" rel="noopener">
+            <img
+              src="assets/projects/autoOperation/portfolio/system-en.webp"
+              data-lang-asset
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="System diagram: the operator and Google Sheets feed the app, which controls Microsoft Edge, saves to LiteDB and sends Telegram alerts"
+              data-i18n-alt="case.system.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="case.run">Checking in rounds</h2>
+          <p data-i18n="case.run.1">Numbers with enough balance are skipped in later rounds, so each round gets shorter. The app waits 5–15 seconds between lookups and stops by itself when every number is done.</p>
+          <a class="figure" href="assets/projects/autoOperation/portfolio/workflow-en.webp" data-lang-asset target="_blank" rel="noopener">
+            <img
+              src="assets/projects/autoOperation/portfolio/workflow-en.webp"
+              data-lang-asset
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="Flowchart of one run: read the list, skip finished numbers, look up the balance, send an alert or retry in the next round"
+              data-i18n-alt="case.run.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container case">
+          <h2 data-i18n="case.failure">Failing safely</h2>
+          <p data-i18n="case.failure.1">An unattended app has to expect expired sessions and dropped connections. Each kind of failure has its own response and its own limit. If it cannot recover, the app stops, keeps the finished results and reports why.</p>
+          <a class="figure" href="assets/projects/autoOperation/portfolio/recovery-en.webp" data-lang-asset target="_blank" rel="noopener">
+            <img
+              src="assets/projects/autoOperation/portfolio/recovery-en.webp"
+              data-lang-asset
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="Four kinds of failure, how the app responds to each, and when it stops safely"
+              data-i18n-alt="case.failure.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="case.arch">Business rules that can be tested alone</h2>
+          <p data-i18n="case.arch.1">The business layer owns the interfaces, and the infrastructure layer implements them. The rules can therefore be tested without a browser or a network: 110 of the 195 test cases cover this layer and finish in about a second.</p>
+          <a class="figure" href="assets/projects/autoOperation/portfolio/architecture-en.webp" data-lang-asset target="_blank" rel="noopener">
+            <img
+              src="assets/projects/autoOperation/portfolio/architecture-en.webp"
+              data-lang-asset
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="N-tier diagram: Application uses Business, Business uses Domain, and Infrastructure implements the Business interfaces"
+              data-i18n-alt="case.arch.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container case">
+          <h2 data-i18n="case.ai">Working with an AI coding agent</h2>
+          <p data-i18n="case.ai.1">I wrote the requirements, made the decisions, tried each stage on the real portal and approved every merge. Claude Code planned the stages and helped write the code and tests. The app itself contains no AI.</p>
+          <a class="figure" href="assets/projects/autoOperation/portfolio/ai-workflow-en.webp" data-lang-asset target="_blank" rel="noopener">
+            <img
+              src="assets/projects/autoOperation/portfolio/ai-workflow-en.webp"
+              data-lang-asset
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="Work split: I handle requirements, decisions and merge checks; Claude Code handles plans, code and tests"
+              data-i18n-alt="case.ai.alt"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container case">
+          <h2 data-i18n="case.next">Want to know more?</h2>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:tieplekha@gmail.com" data-goatcounter-click="email">
+              <i class="bi bi-envelope" aria-hidden="true"></i> <span data-i18n="case.email">Email me</span>
+            </a>
+            <a class="button" href="index.html#projects" data-i18n="case.back">All projects</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

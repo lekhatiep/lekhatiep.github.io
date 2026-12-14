@@ -3,7 +3,8 @@
 
   const nav = document.getElementById("site-nav");
   const toggle = document.querySelector(".nav-toggle");
-  const links = [...nav.querySelectorAll("a")];
+  // Ở trang dự án, menu dẫn về trang chính nên không có section để đánh dấu
+  const links = [...nav.querySelectorAll("a")].filter((link) => document.querySelector(link.hash));
   const sections = links.map((link) => document.querySelector(link.hash));
 
   let lang = "en";
@@ -54,21 +55,30 @@
   // Chuyển đổi ngôn ngữ: mặc định tiếng Anh, lựa chọn được lưu trong localStorage
   const LANG_KEY = "lang";
   const langToggle = document.querySelector(".lang-toggle");
-  const description = document.querySelector('meta[name="description"]');
 
   // Ghi lại bản tiếng Anh có sẵn trong HTML để chuyển ngược về được
   const texts = [
     ...[...document.querySelectorAll("[data-i18n]")].map((el) => [el, "innerHTML", el.dataset.i18n]),
     ...[...document.querySelectorAll("[data-i18n-label]")].map((el) => [el, "ariaLabel", el.dataset.i18nLabel]),
     ...[...document.querySelectorAll("[data-i18n-alt]")].map((el) => [el, "alt", el.dataset.i18nAlt]),
-    [document, "title", "page.title"],
-    [description, "content", "page.description"],
+    ...[...document.querySelectorAll("[data-i18n-content]")].map((el) => [el, "content", el.dataset.i18nContent]),
   ].map(([target, prop, key]) => ({ target, prop, en: target[prop], vi: window.LANG_VI[key] }));
+
+  // Ảnh và video có hai bản, tên file kết thúc bằng -en hoặc -vi
+  document.querySelectorAll("[data-lang-asset]").forEach((el) => {
+    ["src", "href", "poster"].forEach((attr) => {
+      const en = el.getAttribute(attr);
+      if (en) texts.push({ target: el, prop: attr, en, vi: en.replace("-en.", "-vi.") });
+    });
+  });
 
   function setLang(next) {
     lang = next;
     document.documentElement.lang = lang;
-    texts.forEach((t) => (t.target[t.prop] = t[lang]));
+    texts.forEach((t) => {
+      if (t.current !== lang && !(lang === "en" && !t.current)) t.target[t.prop] = t[lang];
+      t.current = lang;
+    });
     langToggle.textContent = lang === "en" ? "Tiếng Việt" : "English";
     langToggle.lang = lang === "en" ? "vi" : "en";
     setMenu(nav.classList.contains("open"));
