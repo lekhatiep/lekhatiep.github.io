@@ -2,872 +2,363 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Tiệp 1933046</title>
-    <meta content="" name="description" />
-    <meta content="" name="keywords" />
+    <title>Tiep Le – .NET Developer</title>
+    <meta
+      name="description"
+      content="Tiep Le – .NET Fullstack Developer in Ho Chi Minh City with 5+ years of experience, specializing in ASP.NET Core, SQL Server and Angular."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Tiep Le – .NET Developer" />
+    <meta
+      property="og:description"
+      content=".NET Fullstack Developer in Ho Chi Minh City with 5+ years of experience, specializing in ASP.NET Core, SQL Server and Angular."
+    />
 
-    <!-- Favicons -->
     <link href="assets/img/favicon.png" rel="icon" />
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
 
-    <!-- Vendor CSS Files -->
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-    <link
-      href="assets/vendor/glightbox/css/glightbox.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-
-    <!-- Template Main CSS File -->
+    <link href="assets/vendor/bootstrap/css/bootstrap-reboot.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap/css/bootstrap-grid.min.css" rel="stylesheet" />
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
     <link href="assets/css/style.css" rel="stylesheet" />
+
+    <script src="assets/js/lang-vi.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
   </head>
 
   <body>
-    <!-- ======= Header ======= -->
-    <header id="header" class="fixed-top">
-      <div class="container d-flex align-items-center justify-content-between">
-        <h1 class="logo"><a href="index.html">Trang của tôi</a></h1>
-        <nav id="navbar" class="navbar">
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="logo" href="#hero" data-i18n="name">Tiep Le</a>
+        <button class="lang-toggle" type="button" lang="vi">Tiếng Việt</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main menu" data-i18n-label="nav.label">
           <ul>
-            <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-            <li><a class="nav-link scrollto" href="#about">Giới thiệu</a></li>
-            <li><a class="nav-link scrollto" href="#services">Sở thích</a></li>
-            <li><a class="nav-link scrollto" href="#work">Kỹ Năng</a></li>
-            <li>
-              <a class="nav-link scrollto" href="#target">Đặt mục tiêu</a>
-            </li>
-            <li>
-              <a class="nav-link">
-                Đổi nền web
-                <input type="color" id="head" name="head" value="#e66465" onchange="setColorBgWeb()"/>
-                <label for="head"></label>
-              </a>
-              
-            </li>
-            
-            <li><a class="nav-link scrollto" href="#contact">Liên Hệ</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
           </ul>
-          <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
-        <!-- .navbar -->
       </div>
     </header>
-    <!-- End Header -->
-
-    <!-- ======= Hero Section ======= -->
-    <div
-      id="hero"
-      class="hero route bg-image"
-      style="background-image: url(assets/img/home-bg.jpg)"
-    >
-      <div class="overlay-itro"></div>
-      <div class="hero-content display-table">
-        <div class="table-cell">
-          <div class="container">
-            <!--<p class="display-6 color-d">Hello, world!</p>-->
-            <h1 class="hero-title mb-4">Tôi là Tiệp</h1>
-            <p class="hero-subtitle">
-              <span
-                class="typed"
-                data-typed-items="Developer, Designer, Freelancer, Photographer, Traveler,"
-              ></span>
-            </p>
-            <!-- <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Learn More</a></p> -->
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- End Hero Section -->
 
     <main id="main">
-      <!-- ======= About Section ======= -->
-      <section id="about" class="about-mf sect-pt4 route">
+      <!-- ======= Hero ======= -->
+      <section id="hero" class="hero">
         <div class="container">
-          <div class="row">
-            <div class="col-sm-12">
-              <div class="box-shadow-full">
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="row">
-                      <div class="col-sm-6 col-md-5">
-                        <div class="about-img">
-                          <img
-                            src="assets/img/my-pic.png"
-                            class="img-fluid rounded b-shadow-a"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                      <div class="col-sm-6 col-md-7">
-                        <div class="about-info">
-                          <p>
-                            <span class="title-s">Tên: </span>
-                            <span>Lê Khả Tiệp</span>
-                          </p>
-                          <p>
-                            <span class="title-s">Profile: </span>
-                            <span>Developer</span>
-                          </p>
-                          <p>
-                            <span class="title-s">Email: </span>
-                            <span>tiep.lekha@hcmut.com</span>
-                          </p>
-                          <p>
-                            <span class="title-s">Điện thoại: </span>
-                            <span>(617) 557-0089</span>
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="about-me pt-4 pt-md-0">
-                      <div class="title-box-2">
-                        <h5 class="title-left">Giới thiệu</h5>
-                      </div>
-                      <p class="lead">
-                        Curabitur non nulla sit amet nisl tempus convallis quis
-                        ac lectus. Curabitur arcu erat, accumsan id imperdiet
-                        et, porttitor at sem. Praesent sapien massa, convallis a
-                        pellentesque nec, egestas non nisi. Nulla porttitor
-                        accumsan tincidunt.
-                      </p>
-                      <p class="lead">
-                        Mauris blandit aliquet elit, eget tincidunt nibh
-                        pulvinar a. Vivamus suscipit tortor eget felis porttitor
-                        volutpat. Vestibulum ac diam sit amet quam vehicula
-                        elementum sed sit amet dui. porttitor at sem.
-                      </p>
-                      <p class="lead">
-                        Nulla porttitor accumsan tincidunt. Quisque velit nisi,
-                        pretium ut lacinia in, elementum id enim. Nulla
-                        porttitor accumsan tincidunt. Mauris blandit aliquet
-                        elit, eget tincidunt nibh pulvinar a.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <h1 data-i18n="name">Tiep Le</h1>
+          <p class="hero-role">.NET Fullstack Developer</p>
+          <p class="hero-summary" data-i18n="hero.summary">
+            I build and optimize web systems with ASP.NET Core, SQL Server and Angular. 5+ years of experience, including 4+ years with .NET.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n="hero.projects">View projects</a>
+            <a class="button" href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer">
+              <i class="bi bi-file-earmark-text" aria-hidden="true"></i> <span data-i18n="cv">Request CV</span>
+            </a>
           </div>
+          <ul class="link-list">
+            <li>
+              <a href="https://github.com/lekhatiep" target="_blank" rel="noopener">
+                <i class="bi bi-github" aria-hidden="true"></i> GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/lekhatiep" target="_blank" rel="noopener">
+                <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="mailto:tieplekha@gmail.com">
+                <i class="bi bi-envelope" aria-hidden="true"></i> Email
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
-      <!-- End About Section -->
 
-      <!-- ======= Services Section ======= -->
-      <section id="services" class="services-mf pt-5 route">
+      <!-- ======= Experience ======= -->
+      <section id="experience" class="section section-alt">
         <div class="container">
-          <div class="row">
-            <div class="col-sm-12">
-              <div class="title-box text-center">
-                <h3 class="title-a">Sở thích</h3>
-                <p class="subtitle-a">Đây là những sở thích của tôi</p>
-                <div class="line-mf"></div>
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-ico">
-                  <span class="ico-circle"><i class="bi bi-laptop"></i></span>
-                </div>
-                <div class="service-content">
-                  <h2 class="s-title">Thiết kế web</h2>
-                  <p class="s-description text-center">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Magni adipisci eaque autem fugiat! Quia, provident vitae!
-                    Magni tempora perferendis eum non provident.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-ico">
-                  <span class="ico-circle"><i class="bi bi-camera2"></i></span>
-                </div>
-                <div class="service-content">
-                  <h2 class="s-title">Chụp ảnh</h2>
-                  <p class="s-description text-center">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Magni adipisci eaque autem fugiat! Quia, provident vitae!
-                    Magni tempora perferendis eum non provident.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-ico">
-                  <span class="ico-circle"><i class="bi bi-airplane"></i></span>
-                </div>
-                <div class="service-content">
-                  <h2 class="s-title">Du lịch</h2>
-                  <p class="s-description text-center">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Magni adipisci eaque autem fugiat! Quia, provident vitae!
-                    Magni tempora perferendis eum non provident.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Services Section -->
-      <!-- ======= Portfolio Section ======= -->
-      <section id="work" class="portfolio-mf sect-pt4 route">
-        <div class="container">
-          <div class="row">
-            <div class="col-sm-12">
-              <div class="title-box text-center">
-                <h3 class="title-a">Kỹ năng</h3>
-                <p class="subtitle-a">Dưới đây là kỹ năng</p>
-                <div class="line-mf"></div>
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-md-12">
-              <div class="skill-mf">
-                <p class="title-s">Kỹ năng</p>
-                <span>HTML</span> <span class="pull-right">85%</span>
-                <div class="progress">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    style="width: 85%"
-                    aria-valuenow="85"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-                <span>CSS3</span> <span class="pull-right">75%</span>
-                <div class="progress">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    style="width: 75%"
-                    aria-valuenow="75"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-                <span>PHP</span> <span class="pull-right">50%</span>
-                <div class="progress">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    style="width: 50%"
-                    aria-valuenow="50"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-                <span>JAVASCRIPT</span> <span class="pull-right">90%</span>
-                <div class="progress">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    style="width: 90%"
-                    aria-valuenow="90"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Portfolio Section -->
+          <h2 data-i18n="nav.experience">Experience</h2>
 
-      <!-- ======= Testimonials Section ======= -->
-      <section id="target" class="portfolio-mf sect-pt4 route">
-        <div class="container">
-          <div class="row">
-            <div class="col-sm-12">
-              <div class="title-box text-center">
-                <h3 class="title-a">Đặt mục tiêu bản thân</h3>
-                <p class="subtitle-a"></p>
-                <div class="line-mf"></div>
-              </div>
+          <article class="job row">
+            <div class="col-lg-3">
+              <p class="job-time">03/2022 – 09/2025</p>
             </div>
-          </div>
-          <div class="row">
-            <div class="col-md-12 d-flex">
-              <div class="col-md-4 p-2">
-                <form id="goal-form" class="needs-validation">
-                  <input id="id" type="text" hidden value="" />
-                  <label class="form-label" for="goal-input"
-                    >Tên Mục tiêu</label
-                  >
-                  <input
-                    type="text"
-                    class="form-control form-control-sm"
-                    id="goal-input"
-                    placeholder="Nhập mục tiêu của bạn"
-                    required
-                  />
-                  <span class="invalid-feedback"
-                    >Please fill out this field.</span
-                  >
-                  <label for="goal-input">Thời gian hoàn thành</label>
-                  <input
-                    type="datetime-local"
-                    class="form-control form-control-sm mt-1"
-                    id="time-input"
-                    placeholder="Thời gian hoàn thành"
-                    required
-                  />
-                  <label for="goal-input">Tiến độ %</label>
-                  <input
-                    type="number"
-                    class="form-control form-control-sm mt-1"
-                    id="process-input"
-                    placeholder="%"
-                    value="0"
-                    min="0"
-                    max="100"
-                    required
-                  />
-                  <button
-                    id="add"
-                    type="submit"
-                    class="btn btn-primary mt-1"
-                    onclick="addNewTarget(event)"
-                  >
-                    Lưu
-                  </button>
-                  <a
-                    id="update"
-                    type="submit"
-                    class="btn btn-info mt-1"
-                    onclick="update()"
-                    style="display: none"
-                  >
-                    Cập nhật
-                  </a>
-                </form>
-              </div>
-              <div class="col-md-8">
-                <div class="skill-mf">
-                  <p class="title-s">Mục tiêu</p>
-                  <div id="listTarget">
-                    <div class="d-flex">
-                      <div class="flex-grow-1">
-                        <span>HTML</span> <span class="pull-right">85%</span>
-                        <div class="progress">
-                          <div
-                            class="progress-bar"
-                            role="progressbar"
-                            style="width: 85%"
-                            aria-valuenow="85"
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                          ></div>
-                        </div>
-                      </div>
-
-                      <div class="">
-                        <a class="btn btn-info" onclick="update(this)"
-                          >Cập nhật</a
-                        >
-                        |
-                        <a class="btn btn-danger" onclick="deleteItem(this)"
-                          >Xóa</a
-                        >
-                      </div>
-                    </div>
-                    <!-- <span>CSS3</span> <span class="pull-right">75%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 75%"
-                        aria-valuenow="75"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-
-                    <span>PHP</span> <span class="pull-right">50%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 50%"
-                        aria-valuenow="50"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div>
-                    <span>JAVASCRIPT</span> <span class="pull-right">90%</span>
-                    <div class="progress">
-                      <div
-                        class="progress-bar"
-                        role="progressbar"
-                        style="width: 90%"
-                        aria-valuenow="90"
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
-                    </div> -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Portfolio Section -->
-
-      <!-- ======= Contact Section ======= -->
-      <section
-        id="contact"
-        class="paralax-mf footer-paralax bg-image sect-mt4 route"
-        style="background-image: url(assets/img/overlay-bg.jpg)"
-      >
-        <div class="overlay-mf"></div>
-        <div class="container">
-          <div class="row">
-            <div class="col-sm-12">
-              <div class="contact-mf">
-                <div id="contact" class="box-shadow-full">
-                  <div class="row">
-                    <div class="col-md-6">
-                      <div class="title-box-2">
-                        <h5 class="title-left">Gửi tin cho tôi</h5>
-                      </div>
-                      <div>
-                        <form
-                          action="forms/contact.php"
-                          method="post"
-                          role="form"
-                          class="php-email-form"
-                        >
-                          <div class="row">
-                            <div class="col-md-12 mb-3">
-                              <div class="form-group">
-                                <input
-                                  type="text"
-                                  name="name"
-                                  class="form-control"
-                                  id="name"
-                                  placeholder="Tên Bạn"
-                                  required
-                                />
-                              </div>
-                            </div>
-                            <div class="col-md-12 mb-3">
-                              <div class="form-group">
-                                <input
-                                  type="email"
-                                  class="form-control"
-                                  name="email"
-                                  id="email"
-                                  placeholder="Email"
-                                  required
-                                />
-                              </div>
-                            </div>
-                            <div class="col-md-12 mb-3">
-                              <div class="form-group">
-                                <input
-                                  type="text"
-                                  class="form-control"
-                                  name="subject"
-                                  id="subject"
-                                  placeholder="Tiêu đề"
-                                  required
-                                />
-                              </div>
-                            </div>
-                            <div class="col-md-12">
-                              <div class="form-group">
-                                <textarea
-                                  class="form-control"
-                                  name="message"
-                                  rows="5"
-                                  placeholder="Nội dung "
-                                  required
-                                ></textarea>
-                              </div>
-                            </div>
-                            <div class="col-md-12 text-center my-3">
-                              <div class="loading">Loading</div>
-                              <div class="error-message"></div>
-                              <div class="sent-message">
-                                Your message has been sent. Thank you!
-                              </div>
-                            </div>
-                            <div class="col-md-12 text-center">
-                              <button
-                                type="submit"
-                                class="button button-a button-big button-rouded"
-                              >
-                                Gửi
-                              </button>
-                            </div>
-                          </div>
-                        </form>
-                      </div>
-                    </div>
-                    <div class="col-md-6">
-                      <div class="title-box-2 pt-4 pt-md-0">
-                        <h5 class="title-left">Liên hệ</h5>
-                      </div>
-                      <div class="more-info">
-                        <p class="lead"></p>
-                        <ul class="list-ico">
-                          <li>
-                            <span class="bi bi-geo-alt"></span> 329 Tân bình,
-                            P13, Hồ Chí Minh
-                          </li>
-                          <li>
-                            <span class="bi bi-phone"></span> (617) 557-0089
-                          </li>
-                          <li>
-                            <span class="bi bi-envelope"></span>
-                            tiep.lekha@hcmut.edu.vn
-                          </li>
-                        </ul>
-                      </div>
-                      <div class="socials">
-                        <ul>
-                          <li>
-                            <a href=""
-                              ><span class="ico-circle"
-                                ><i class="bi bi-facebook"></i></span
-                            ></a>
-                          </li>
-                          <li>
-                            <a href=""
-                              ><span class="ico-circle"
-                                ><i class="bi bi-instagram"></i></span
-                            ></a>
-                          </li>
-                          <li>
-                            <a href=""
-                              ><span class="ico-circle"
-                                ><i class="bi bi-twitter"></i></span
-                            ></a>
-                          </li>
-                          <li>
-                            <a href=""
-                              ><span class="ico-circle"
-                                ><i class="bi bi-linkedin"></i></span
-                            ></a>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Contact Section -->
-    </main>
-    <!-- End #main -->
-
-    <!-- ======= Footer ======= -->
-    <!-- <footer>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="copyright-box">
-              <p class="copyright">
-                &copy; Copyright <strong>Tiep</strong>. All Rights Reserved
+            <div class="col-lg-9">
+              <h3>.NET Developer, Ndex Technologies</h3>
+              <p class="meta" data-i18n="ndex.meta">
+                A 10+ year-old multi-tenant contest platform for a US client. Team of 4 developers and 1 QC.
               </p>
-              <div class="credits"></div>
+              <ul>
+                <li data-i18n="ndex.mail">
+                  Cut the mail recipient preview time (matching a 60,000-email CSV against existing users) from <strong>30 minutes to 3 seconds</strong> by refactoring C# logic and optimizing SQL queries.
+                </li>
+                <li data-i18n="ndex.search">
+                  Sped up site-wide search on a corporate training portal from <strong>15 seconds to 3 seconds</strong> using SQL Server Full-Text Search with synonym expansion.
+                </li>
+                <li data-i18n="ndex.export">
+                  Reduced the export time of a 60,000-row CSV in a Windows Service from <strong>over 30 minutes to under 15 minutes</strong>.
+                </li>
+                <li data-i18n="ndex.sync">
+                  Built API-based user data synchronization between the main application and a standalone .NET Core service storing AES-encrypted data.
+                </li>
+                <li data-i18n="ndex.migrate">
+                  Migrated the admin mailing feature from .NET Framework to .NET Core.
+                </li>
+                <li data-i18n="ndex.paypal">
+                  Integrated the PayPal SDK into the donation module of a community events website.
+                </li>
+              </ul>
+              <p class="tech">ASP.NET MVC, .NET Core, SQL Server, Windows Service</p>
+            </div>
+          </article>
+
+          <article class="job row">
+            <div class="col-lg-3">
+              <p class="job-time">03/2021 – 02/2022</p>
+            </div>
+            <div class="col-lg-9">
+              <h3>.NET Developer, VV Solutions</h3>
+              <p class="meta" data-i18n="vv.meta">An ERP system built from scratch.</p>
+              <ul>
+                <li data-i18n="vv.api">
+                  Built REST APIs for the HR module and parts of the Accounting module, designing the database with Entity Framework Code First.
+                </li>
+                <li data-i18n="vv.jobs">
+                  Implemented background jobs with Hangfire; deployed with Docker and CI/CD pipelines on Jenkins and GitLab.
+                </li>
+              </ul>
+              <p class="tech">.NET Core, PostgreSQL, Hangfire, Docker</p>
+            </div>
+          </article>
+
+          <article class="job row">
+            <div class="col-lg-3">
+              <p class="job-time">07/2019 – 04/2020</p>
+            </div>
+            <div class="col-lg-9">
+              <h3>Backend Developer, RikkeiSoft</h3>
+              <p class="meta" data-i18n="rikkei.meta">Developed RESTful APIs with PHP (CakePHP) and MySQL.</p>
+            </div>
+          </article>
+
+          <article class="job row">
+            <div class="col-lg-3">
+              <p class="job-time">11/2017 – 04/2019</p>
+            </div>
+            <div class="col-lg-9">
+              <h3>SAP Developer, FPT Software</h3>
+              <p class="meta" data-i18n="fpt.meta">
+                Developed financial reports and database structures using ABAP on SAP HANA, and automated data extraction.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ======= Projects ======= -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 data-i18n="nav.projects">Projects</h2>
+          <div class="row project-grid">
+            <div class="col-lg-6">
+              <article class="card">
+                <h3 data-i18n="exam.title">Driving License Exam Preparation App</h3>
+                <p class="meta" data-i18n="exam.meta">Personal project, 2026</p>
+                <p data-i18n="exam.desc">
+                  A web app for practicing the driving theory test with randomized exams and question review.
+                </p>
+                <ul>
+                  <li data-i18n="exam.split">Separate Angular frontend and Web API backend.</li>
+                  <li data-i18n="exam.deploy">
+                    Automated deployment to Azure with a GitHub Actions CI/CD pipeline.
+                  </li>
+                </ul>
+                <p class="tech">
+                  ASP.NET Core, Web API, SQL Server, Angular 18, Azure, GitHub
+                  Actions
+                </p>
+                <ul class="link-list">
+                  <li>
+                    <a href="https://github.com/lekhatiep/Svlaixe" target="_blank" rel="noopener">
+                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.backend">Backend code</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/lekhatiep/Felaixe" target="_blank" rel="noopener">
+                      <i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="exam.frontend">Frontend code</span>
+                    </a>
+                  </li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="col-lg-6">
+              <article class="card">
+                <h3>AutoOperation</h3>
+                <p class="meta" data-i18n="auto.meta">
+                  Personal project, 2026, AI-assisted with Claude Code
+                </p>
+                <p data-i18n="auto.desc">
+                  A tool that automates subscriber balance checks: it reads lists from Google Sheets, looks them up on a web portal and sends Telegram alerts.
+                </p>
+                <ul>
+                  <li data-i18n="auto.requirements">Wrote the business requirements.</li>
+                  <li data-i18n="auto.architecture">
+                    N-tier structure with interface-based dependencies and unit tests using xUnit and Moq.
+                  </li>
+                  <li data-i18n="auto.resilience">
+                    Handles session expiry, network drops and retries, with pause and resume.
+                  </li>
+                  <li data-i18n="auto.package">
+                    Packaged as a self-contained Windows build for a non-technical user.
+                  </li>
+                </ul>
+                <p class="tech">
+                  .NET 8, Blazor Server, Playwright, Google Sheets API, LiteDB,
+                  xUnit
+                </p>
+              </article>
             </div>
           </div>
         </div>
-      </div>
-    </footer> -->
-    <!-- End  Footer -->
+      </section>
 
-    <div id="preloader"></div>
-    <a
-      href="#"
-      class="back-to-top d-flex align-items-center justify-content-center"
-      ><i class="bi bi-arrow-up-short"></i
-    ></a>
+      <!-- ======= Skills ======= -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <h2 data-i18n="nav.skills">Skills</h2>
+          <dl class="skills">
+            <div class="row">
+              <dt class="col-md-3">Backend</dt>
+              <dd class="col-md-9">
+                <p><strong data-i18n="skills.main">Main:</strong> C#, ASP.NET Core, ASP.NET MVC, Web API</p>
+                <p><strong data-i18n="skills.used">Also used:</strong> .NET Framework, Entity Framework, Dapper, Hangfire</p>
+              </dd>
+            </div>
+            <div class="row">
+              <dt class="col-md-3">Database</dt>
+              <dd class="col-md-9">
+                <p><strong data-i18n="skills.main">Main:</strong> SQL Server</p>
+                <p><strong data-i18n="skills.used">Also used:</strong> PostgreSQL, MySQL</p>
+              </dd>
+            </div>
+            <div class="row">
+              <dt class="col-md-3">Frontend</dt>
+              <dd class="col-md-9">
+                <p><strong data-i18n="skills.used">Also used:</strong> Angular, JavaScript, jQuery, HTML/CSS, Bootstrap</p>
+              </dd>
+            </div>
+            <div class="row">
+              <dt class="col-md-3">Testing</dt>
+              <dd class="col-md-9">
+                <p><strong data-i18n="skills.used">Also used:</strong> xUnit, Moq</p>
+              </dd>
+            </div>
+            <div class="row">
+              <dt class="col-md-3">DevOps / Cloud</dt>
+              <dd class="col-md-9">
+                <p>
+                  <strong data-i18n="skills.used">Also used:</strong> Git, GitHub Actions, GitLab CI/CD, Docker,
+                  Azure (App Service, SQL Database), IIS, Windows Server
+                </p>
+              </dd>
+            </div>
+            <div class="row">
+              <dt class="col-md-3" data-i18n="skills.integrations">Integrations</dt>
+              <dd class="col-md-9">
+                <p><strong data-i18n="skills.used">Also used:</strong> PayPal SDK, Mailgun</p>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
 
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendor/typed.js/typed.umd.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
+      <!-- ======= About ======= -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 data-i18n="nav.about">About</h2>
+          <div class="row about">
+            <div class="col-md-3">
+              <img
+                class="about-photo"
+                src="assets/img/my-pic.png"
+                width="288"
+                height="288"
+                loading="lazy"
+                alt="Portrait of Tiep Le" data-i18n-alt="about.photo"
+              />
+            </div>
+            <div class="col-md-9">
+              <p data-i18n="about.work">
+                I am a .NET developer based in Ho Chi Minh City. In my most recent job, I delivered assigned tasks independently and clarified requirements directly with the US client when needed.
+              </p>
+              <p data-i18n="about.break">
+                Since October 2025, I have been on a career break to complete my engineering degree and build the personal projects above.
+              </p>
+              <h3 data-i18n="about.education">Education and certifications</h3>
+              <ul>
+                <li data-i18n="about.degree">
+                  Bachelor of Engineering in Computer Science, Ho Chi Minh City University of Technology (2019 – 2025)
+                </li>
+                <li>
+                  Software Architecture &amp; System Design Practical Case Studies,
+                  Udemy (2026)
+                </li>
+                <li>
+                  Software Architecture &amp; Design of Modern Large Scale Systems,
+                  Udemy (2026)
+                </li>
+                <li data-i18n="about.english">English: TOEIC Listening &amp; Reading 670</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
-    <!-- <script src="assets/js/myScript.js"></script> -->
-    <script>
-      function addNewTarget(e) {
-        e.preventDefault();
-        var id = "id" + Math.random().toString(16).slice(2);
-        var listTarget = [];
-        var nameTarget = document.getElementById("goal-input");
-        var timeFinishTarget = document.getElementById("time-input");
-        var processEl = document.getElementById("process-input");
-        var elList = document.getElementById("listTarget");
-
-        listTarget.push({
-          id,
-          nameTarget: nameTarget.value,
-          timeFinishTarget: timeFinishTarget.value,
-          process: processEl.value,
-        });
-
-        if (validate())
-          alert("Ô không được bỏ trống hoặc tiến độ không được quá 100");
-        else {
-          var data = JSON.stringify(listTarget);
-
-          var list = getCookie("listTarget");
-          var elList = document.getElementById("listTarget");
-
-          if (list != "") {
-            var dataArr = JSON.parse(list);
-            dataArr.push({
-              id: id,
-              nameTarget: nameTarget.value,
-              timeFinishTarget: timeFinishTarget.value,
-              process: processEl.value,
-            });
-            setCookie("listTarget", JSON.stringify(dataArr), 30);
-          } else {
-            setCookie("listTarget", data, 30);
-          }
-
-          alert("Tạo mục tiêu thành công");
-          LoadTarget();
-        }
-      }
-
-      function LoadTarget() {
-        var list = getCookie("listTarget");
-        var elList = document.getElementById("listTarget");
-
-        if (list != "") {
-          var data = JSON.parse(list);
-          var html = "";
-
-          data.forEach((data, i) => {
-            html += `<div class="d-flex">
-                      <div class="flex-grow-1 p-1">
-                        <div class="d-flex justify-content-between">
-                          <span>${data.nameTarget} </span> 
-                          <span class="pull-right">Thời gian hoàn thành:  ${data.timeFinishTarget}</span>
-                        </div>
-
-                       
-                        <div class="progress">
-                          <div
-                            class="progress-bar"
-                            role="progressbar"
-                            style="width: ${data.process}%"
-                            aria-valuenow="${data.process}"
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                          ></div>
-                        </div>
-                      </div>
-                     
-                      <div class="">
-                        <a class="btn btn-info" onclick="edit('${data.id}')">Cập nhật</a>
-                        |
-                        <a class="btn btn-danger" onclick="deleteTarget('${data.id}')">Xóa</a>
-                      </div>
-                    </div>`;
-          });
-
-          elList.innerHTML = html;
-        }
-      }
-
-      LoadTarget();
-
-      function edit(id) {
-        var nameTarget = document.getElementById("goal-input");
-        var timeFinishTarget = document.getElementById("time-input");
-        var btnS = document.getElementById("add");
-        var btnU = document.getElementById("update");
-        var list = getCookie("listTarget");
-        var processEl = document.getElementById("process-input");
-        var elList = document.getElementById("listTarget");
-
-        var idEl = document.getElementById("id");
-        btnS.style.display = "none";
-        btnU.style.display = "block";
-        if (list != "") {
-          var data = JSON.parse(list);
-
-          var result = data.filter((data, index) => {
-            return data.id === id;
-          });
-
-          if (result) {
-            nameTarget.value = result[0].nameTarget;
-            timeFinishTarget.value = result[0].timeFinishTarget;
-            processEl.value = result[0].process;
-            idEl.value = id;
-          }
-        }
-      }
-
-      function validate() {
-        var nameTarget = document.getElementById("goal-input");
-        var timeFinishTarget = document.getElementById("time-input");
-        var processEl = document.getElementById("process-input");
-
-        if (
-          nameTarget.value == "" ||
-          timeFinishTarget.value == "" ||
-          +processEl.value > 100
-        )
-          return true;
-        else return false;
-      }
-      function update() {
-        var nameTarget = document.getElementById("goal-input");
-        var timeFinishTarget = document.getElementById("time-input");
-        var idEl = document.getElementById("id");
-        var btnS = document.getElementById("add");
-        var btnU = document.getElementById("update");
-        var processEl = document.getElementById("process-input");
-
-        var list = getCookie("listTarget");
-        var elList = document.getElementById("listTarget");
-
-        if (validate())
-          alert("Ô không được bỏ trống hoặc tiến độ không được quá 100");
-        else {
-          if (list != "") {
-            var data = JSON.parse(list);
-
-            var index = data.findIndex((data, index) => {
-              return data.id === idEl.value;
-            });
-
-            data[index].nameTarget = nameTarget.value;
-            data[index].timeFinishTarget = timeFinishTarget.value;
-            data[index].process = processEl.value;
-
-            btnS.style.display = "block";
-            btnU.style.display = "none";
-            nameTarget.value = "";
-            timeFinishTarget.value = "";
-            processEl.value = value = "";
-            setCookie("listTarget", JSON.stringify(data), 30);
-
-            LoadTarget();
-          }
-        }
-      }
-
-      function deleteTarget(id) {
-        var list = getCookie("listTarget");
-
-        if (list != "") {
-          var data = JSON.parse(list);
-
-          var result = data.filter((data, index) => {
-            return data.id !== id;
-          });
-
-          setCookie("listTarget", JSON.stringify(result), 30);
-
-          LoadTarget();
-        }
-      }
-
-
-      function setColorBgWeb(){
-        var headColor = document.getElementById("head");
-        var bodyEL = document.querySelector("body");
-
-        var colorBg = getCookie("colorBg");
-
-        if (colorBg != ""){
-
-          bodyEL.style.backgroundColor = colorBg;
-          setCookie("colorBg",headColor.value,30)
-          
-        }else{
-          setCookie("colorBg",headColor.value,30)
-        }
-
-        LoadColorBg();
-      }
-
-
-
-      LoadColorBg();
-      function LoadColorBg(){
-        var bodyEL = document.querySelector("body");
-        var headColor = document.getElementById("head");
-        var colorBg = getCookie("colorBg");
-
-        if (colorBg != ""){
-
-          bodyEL.style.backgroundColor = colorBg;
-          headColor.value = colorBg;
-        }
-      }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      //Set cookie
-      function setCookie(cname, cvalue, exdays) {
-        const d = new Date();
-        d.setTime(d.getTime() + exdays * 24 * 60 * 60 * 1000);
-        let expires = "expires=" + d.toUTCString();
-        document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
-      }
-
-      function getCookie(cname) {
-        let name = cname + "=";
-        let ca = document.cookie.split(";");
-        for (let i = 0; i < ca.length; i++) {
-          let c = ca[i];
-          while (c.charAt(0) == " ") {
-            c = c.substring(1);
-          }
-          if (c.indexOf(name) == 0) {
-            return c.substring(name.length, c.length);
-          }
-        }
-        return "";
-      }
-    </script>
+      <!-- ======= Contact ======= -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <h2 data-i18n="nav.contact">Contact</h2>
+          <p data-i18n="contact.intro">The fastest way to reach me is by email.</p>
+          <a class="button button-primary" href="mailto:tieplekha@gmail.com">
+            <i class="bi bi-envelope" aria-hidden="true"></i> tieplekha@gmail.com
+          </a>
+          <ul class="link-list">
+            <li>
+              <a href="https://linkedin.com/in/lekhatiep" target="_blank" rel="noopener">
+                <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/lekhatiep" target="_blank" rel="noopener">
+                <i class="bi bi-github" aria-hidden="true"></i> GitHub
+              </a>
+            </li>
+            <li>
+              <a href="mailto:tieplekha@gmail.com?subject=CV%20request%20-%20.NET%20Developer">
+                <i class="bi bi-file-earmark-text" aria-hidden="true"></i> <span data-i18n="cv">Request CV</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
