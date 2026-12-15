@@ -1,3 +1,7 @@
 ./files
 # CV có thông tin cá nhân, không đưa lên git
 files/
+
+# File gốc của chứng chỉ, trang chỉ dùng ảnh nhỏ .webp
+assets/img/certificates/*
+!assets/img/certificates/*.webp
